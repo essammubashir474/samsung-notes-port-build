@@ -50,6 +50,10 @@ The Samsung Account app is not used, because it only serves apps signed by Samsu
 - Not yet tested: renewal of the sign-in after it expires (about a day after signing in; if Samsung refuses it, Notes asks you to sign in again and nothing is lost), signing out, voice recordings, PDF and Office export, note locking with a Samsung account.
 - Tested on one phone so far. Other non-Samsung phones with Android 10 or newer and a 64-bit ARM processor should work the same way; reports from other phones are welcome in Issues.
 
+## Support
+
+If this port is useful to you, you can support the work on [Ko-fi](https://ko-fi.com/essam474) or [Liberapay](https://liberapay.com/essam474).
+
 ## Disclaimer
 
 Not affiliated with Samsung. Samsung Notes and the Samsung name belong to Samsung Electronics. This is an unofficial port for people who want to use their Samsung Notes on another phone.
